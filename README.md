@@ -35,7 +35,7 @@ If you use LMRG-1 in your research or architecture, please cite it using the met
   title = {{LMRG-1: Intent-as-Code Telemetry Framework for Zero-Latency Cognitive Agent Execution}},
   year = {2026},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.23839308},
-  url = {[https://doi.org/10.5281/zenodo.23839308](https://doi.org/10.5281/zenodo.23839308)}
+  doi = {10.5281/zenodo.24546452},
+  url = {[https://doi.org/10.5281/zenodo.24546452](https://doi.org/10.5281/zenodo.24546452)}
 }
 
