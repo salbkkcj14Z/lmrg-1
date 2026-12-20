@@ -1,0 +1,5 @@
+ledger.sqlite3
+ledger.sqlite3-*
+__pycache__/
+*.pyc
+.env
