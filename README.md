@@ -1,41 +1,8 @@
-<a href="https://doi.org/10.5281/zenodo.24546452"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24546452.svg" alt="DOI"></a>
-# LMRG-1
-> **Intent-Driven Cognitive Programming Framework**
-
-An enterprise-ready proof-of-work demonstrating the shift from traditional, syntax-heavy procedural code to telemetry-steered cognitive architecture. Built on high-concurrency async patterns, geometric state-space routing, and zero-trust verification.
-
----
-## Architecture Overview
-
-Traditional software engineering relies on deterministic procedural control loops. This framework operationalizes intent-based execution:
-
-* **Intent Vectors:** High-dimensional goal declarations replacing manual step-by-step logic.
-* **Zero-Trust Telemetry Gate:** Microsecond HMAC-SHA256 payload verification to enforce data integrity and detect tampering in transit.
-* **Uncollapsed State Processing:** Dynamic context management that maintains ambient system awareness prior to state resolution.
-
----
-
-## Quickstart
-
-### 1. Requirements
-* Python 3.10+
-* FastAPI
-* Uvicorn
-* Pydantic
-
-### 2. Run the Telemetry Engine
-```bash
-uvicorn main:app --reload --port 8000## Citation
-
-If you use LMRG-1 in your research or architecture, please cite it using the metadata below:
-
-```bibtex
-@software{Timpko_LMRG_2026,
-  author = {Timpko, Chuck},
-  title = {{LMRG-1: Intent-as-Code Telemetry Framework for Zero-Latency Cognitive Agent Execution}},
-  year = {2026},
-  publisher = {Zenodo},
-  doi = {10.5281/zenodo.24546452},
-  url = {[https://doi.org/10.5281/zenodo.24546452](https://doi.org/10.5281/zenodo.24546452)}
-}
-
+# LMRG-1 Audit & Merge-Gate Harness
+- `verify_receipt.py`: Zero-dependency canonical SHA-256 (`LMRG1-ZERO-TRUST-2026|`) and optional `HMAC-SHA256` verifier (`LMRG1_HMAC_KEY`).
+- `fuzz_gate.py`: Boundary and malformed-payload checks for cold-chain envelopes.
+- `idempotency_gate.py`: SQLite-backed composite key gate (`stack_id|norm_entity|evaluated_utc`) that commits new records (`200 COMMITTED`), no-ops identical alias replays (`200 ALREADY_APPLIED`), and holds conflicting payloads (`409 CONFLICT_HOLD`).
+- `audit_proof.txt`: Timestamped Crostini verification log (2026-12-20).
+- Provenance: ORCID `0009-0008-9147-8697`; Zenodo DOIs `10.5281/zenodo.24301371` (v4) and `10.5281/zenodo.24546452` (v5). Local CLI gates are not part of the Zenodo zip archive.
+- Stack note: Zenodo v5 documents the 5-stack baseline; the remaining 4 stacks in the live MCP engine are pending a future release.
+- Scope limits: SHA-256 runs before HMAC; `dev-audit-key-change-me` is fixture-only; cryptographic checks do not replace upstream sensor truth or authoritative identity resolution.

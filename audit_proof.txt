@@ -1,0 +1,28 @@
+Sun Dec 20 19:56:35 UTC 2026
+total 36
+drwxr-xr-x 1 cchazzer1974 cchazzer1974  254 Dec 20 14:56 .
+drwx------ 1 cchazzer1974 cchazzer1974  224 Dec 20 14:28 ..
+-rw-r--r-- 1 cchazzer1974 cchazzer1974   29 Dec 20 14:56 audit_proof.txt
+-rw-r--r-- 1 cchazzer1974 cchazzer1974 1269 Dec 20 14:34 fuzz_gate.py
+-rw-r--r-- 1 cchazzer1974 cchazzer1974 2006 Dec 20 14:55 idempotency_gate.py
+-rw-r--r-- 1 cchazzer1974 cchazzer1974  164 Dec 20 14:29 receipt.json
+-rw-r--r-- 1 cchazzer1974 cchazzer1974  264 Dec 20 14:35 signed_receipt.json
+-rw-r--r-- 1 cchazzer1974 cchazzer1974  163 Dec 20 14:29 tampered.json
+-rw-r--r-- 1 cchazzer1974 cchazzer1974  263 Dec 20 14:35 tampered_signed.json
+-rw-r--r-- 1 cchazzer1974 cchazzer1974 1243 Dec 20 14:34 verify_receipt.py
+[PASS] nominal         -> 200 (ALLOW)
+[PASS] lower_edge      -> 200 (ALLOW)
+[PASS] upper_edge      -> 200 (ALLOW)
+[PASS] defrost_attack  -> 422 (BOUNDARY_EXCURSION:42.0)
+[PASS] bool_trap       -> 422 (NON_FINITE_OR_INVALID_TEMP)
+[PASS] missing_field   -> 422 (NON_FINITE_OR_INVALID_TEMP)
+[PASS] truncated_json  -> 422 (INVALID_JSON:Expecting ',' delimiter)
+[PASS] nan_literal     -> 422 (NON_FINITE_OR_INVALID_TEMP)
+PASS SHA+HMAC d9e42da4a82c2312
+FAIL HMAC_MISMATCH
+WRONG_KEY_REJECTED
+FAIL SHA_MISMATCH
+TAMPER_REJECTED
+first        -> 200 COMMITTED:financial|midland funding|2026-12-20T19:00:00Z
+alias_replay -> 200 ALREADY_APPLIED:financial|midland funding|2026-12-20T19:00:00Z
+conflict     -> 409 CONFLICT_HOLD:financial|midland funding|2026-12-20T19:00:00Z

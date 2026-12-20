@@ -1,0 +1,7 @@
+{
+  "stack_id": "thermal_trace",
+  "coil_temp_c": 42.0,
+  "rlhf_used": false,
+  "webcrypto_sha256_seal": "d9e42da4a82c2312cda888717df112a873431c77f7f235f97958a7745ceed1db",
+  "hmac_sha256_seal": "2661462abd1c373bb5691557d6b1573575ca014009f5acdb9ecd493f9e55300c"
+}
